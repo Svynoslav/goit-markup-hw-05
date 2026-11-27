@@ -6,7 +6,10 @@
 
 .footer-container {
   display: flex;
-  justify-content: space-between;
+}
+
+.footer-text-wrap {
+  margin-right: 120px;
 }
 
 .logo-footer {
@@ -16,6 +19,10 @@
 
 .footer-text {
   max-width: 264px;
+}
+
+.footer-social-wrap {
+  margin-right: 83px;
 }
 
 .footer-socials-title {
@@ -39,6 +46,10 @@
 
 .footer-subscribe-title {
   margin-bottom: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #fff;
 }
 
 .footer-subscribe-form {
@@ -78,8 +89,9 @@
   justify-content: center;
   gap: 16px;
 }
-.footer-subscribe-btn:hover {
-  background: #31d0aa;
+.footer-subscribe-btn:hover,
+.footer-subscribe-btn:focus {
+  background-color: #31d0aa;
 }
 
 .footer-subscribe-btn-text {
