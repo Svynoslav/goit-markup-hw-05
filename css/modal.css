@@ -212,6 +212,7 @@
 }
 
 .modal-terms-icon {
+  box-sizing: border-box;
   width: 16px;
   height: 16px;
   padding: 3px;
@@ -236,4 +237,5 @@
   text-decoration: underline;
   text-decoration-skip-ink: none;
   color: #4d5ae5;
+  display: inline;
 }
