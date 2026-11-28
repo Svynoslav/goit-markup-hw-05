@@ -28,6 +28,7 @@
     0 1px 3px 0 rgba(0, 0, 0, 0.12),
     0 2px 1px 0 rgba(0, 0, 0, 0.2);
   position: relative;
+  max-width: 408px;
 }
 
 .modal-form-title {
@@ -58,7 +59,8 @@
   border-color: #404bbf;
   background-color: #404bbf;
 }
-.modal-close-btn:hover .modal-close-icon {
+.modal-close-btn:hover,
+.modal-close-icon {
   color: #fff;
 }
 
@@ -184,20 +186,56 @@
   background-color: #404bbf;
 }
 
-.modal-checkbox {
+.modal-checkbox-wrap {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-bottom: 24px;
 }
 
+/* .modal-checkbox {
+  border-radius: 2px;
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-checkbox:checked {
+  background-color: #404bbf;
+} */
+.modal-checkbox {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
 .modal-terms {
-  display: block;
+  display: flex;
+  justify-content: left;
+  align-items: center;
   font-size: 12px;
   line-height: 1.16667;
   letter-spacing: 0.04em;
   color: #8e8f99;
-  margin-left: 8px;
+}
+
+.modal-terms-icon {
+  width: 16px;
+  height: 16px;
+  padding: 3px;
+  border-radius: 2px;
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  color: transparent;
+  margin-right: 8px;
+  transition:
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-checkbox:checked + .modal-terms .modal-terms-icon {
+  background-color: #404bbf;
+  border-color: #404bbf;
+  color: #f4f4fd;
 }
 
 .modal-terms-link {
